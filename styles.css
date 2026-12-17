@@ -234,3 +234,4 @@ h2 { font-size: clamp(1.7rem, 3.5vw, 2.4rem); line-height: 1.2; margin: 0 0 20px
 @media (max-width: 720px) {
   .hero { padding: 150px 16px 72px; }
 }
+.hero h1, .hero .sub { text-wrap: balance; }

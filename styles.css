@@ -188,3 +188,38 @@ h2 { font-size: clamp(1.7rem, 3.5vw, 2.4rem); line-height: 1.2; margin: 0 0 20px
   .fact:nth-child(2) { border-right: 0; }
   .fact:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
 }
+
+/* Top navigation */
+.topnav {
+  position: absolute; top: 0; left: 0; right: 0; z-index: 2;
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 16px; padding: 28px 40px;
+}
+.menu { display: flex; gap: 28px; }
+.menu a { color: rgba(255, 255, 255, .85); text-decoration: none; font-weight: 600; font-size: .95rem; }
+.menu a:hover, .menu a[aria-current="page"] { color: #fff; box-shadow: inset 0 -2px 0 var(--accent); }
+.hero { padding-top: 120px; }
+.hero-inner { padding-bottom: 0; }
+
+@media (max-width: 720px) {
+  .topnav { flex-direction: column; padding: 20px 16px; gap: 14px; }
+  .menu { gap: 18px; flex-wrap: wrap; justify-content: center; }
+  .menu a { font-size: .9rem; }
+  .hero { padding-top: 140px; }
+}
+
+/* Inner pages */
+.page-head {
+  position: relative;
+  padding: 150px 16px 80px;
+  text-align: center;
+  color: var(--hero-text);
+  background:
+    linear-gradient(180deg, rgba(14, 16, 40, .55), rgba(14, 16, 40, .75)),
+    url("hero.jpg") left center / cover no-repeat,
+    var(--hero-bg);
+}
+.page-head h1 { font-family: "Gelasio", Georgia, serif; font-weight: 400; font-size: clamp(2.2rem, 5vw, 3.4rem); margin: 0; }
+.page-body { max-width: 680px; text-align: center; }
+.page-body p { color: var(--muted); font-size: 1.15rem; margin: 0 0 32px; }
+@media (max-width: 720px) { .page-head { padding-top: 160px; } }
